@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>時刻和軌道，以公司 TOMIS 為準｜班喵喵</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", "Segoe UI", Roboto, sans-serif; max-width: 560px; margin: 0 auto; padding: 20px 16px 40px; color: #1a1a1a; line-height: 1.5; background: #FFF7ED; font-size: 1.1rem; }
+    header { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+    header img { width: 56px; height: 56px; border-radius: 13px; }
+    h1 { font-size: 1.45rem; line-height: 1.3; margin: 0; }
+    h2 { font-size: 1.2rem; margin: 28px 0 10px; }
+    .card { background: #fff; border-radius: 16px; padding: 14px; margin: 0 0 14px; }
+    .card img { width: 100%; display: block; border-radius: 10px; }
+    .step { color: #C2410C; font-weight: 800; margin: 0 0 10px; }
+    .hint { color: #57534E; font-size: 1rem; margin: 10px 0 0; }
+    .rank { display: flex; align-items: center; gap: 12px; padding: 12px; border-radius: 12px; margin-bottom: 8px; border: 2px solid #E7E5E4; }
+    .rank.top { border-color: #15803D; background: #F0FDF4; }
+    .rank .i { font-size: 1.8rem; }
+    .rank b { display: block; }
+    .rank small { color: #57534E; font-size: .95rem; }
+    .rank .ok { margin-left: auto; color: #15803D; font-weight: 800; white-space: nowrap; }
+    .hit { display: inline-block; border: 3px solid #EA580C; border-radius: 9px; padding: 3px 12px; color: #1D4ED8; font-weight: 700; }
+    .chip { display: inline-block; background: #FFF7ED; border-radius: 9px; padding: 3px 10px; color: #C2410C; font-weight: 700; }
+    .chip.on { border: 3px solid #EA580C; }
+    .yes { color: #15803D; font-weight: 700; }
+    .row { display: flex; align-items: center; text-align: center; font-weight: 700; }
+    .row > * { flex: 1; }
+    .btn { display: block; background: #C2410C; color: #fff; text-align: center; font-weight: 800; border-radius: 14px; padding: 16px; text-decoration: none; }
+    .fake { padding: 10px; border-radius: 10px; font-size: 1rem; }
+    .phone { border: 2px solid #D6D3D1; border-radius: 12px; padding: 12px; }
+    .right { text-align: right; color: #1D4ED8; font-weight: 700; }
+  </style>
+</head>
+<body>
+<header><img src="shiftmyou-icon.png" alt=""><h1>時刻和軌道，以公司 TOMIS 為準</h1></header>
+<div class="card">
+  <div class="rank top"><span class="i">📱</span><span><b>公司 TOMIS</b><small>最即時</small></span><span class="ok">✓ 看這個</span></div>
+  <div class="rank"><span class="i">📄</span><span><b>紙本勤務卡</b><small>凌晨印的，早上可能又變</small></span></div>
+  <div class="rank" style="margin-bottom:0"><span class="i">🐱</span><span><b>班喵喵</b><small>不一定是當天最新的</small></span></div>
+</div>
+
+<h2>軌道跟 TOMIS 不一樣？改一下</h2>
+<div class="card"><p class="step">① 今日勤務卡，點車次</p><span class="hit">1550</span></div>
+<div class="card"><p class="step">② 停靠表，點不一樣的那格</p><img src="shiftmyou-tomis-1.jpg" alt="停靠表，台中的軌道框起來"></div>
+<div class="card"><p class="step">③ 選 TOMIS 上的軌道</p><img src="shiftmyou-tomis-2.jpg" alt="選今天的軌道，W1 框起來"></div>
+<div class="card"><p class="step">④ 好了，同車次的人都看得到</p>
+  <div class="row"><span>台中</span><span style="font-weight:400">17:04:45</span><span style="background:#FFEDD5;border-radius:9px;color:#C2410C;padding:4px">W1<br><small style="color:#374151;font-weight:400">月台 2A</small></span><span class="yes">◀ 左</span></div>
+  <p class="hint">只改今天，開門側跟著換。</p></div>
+
+<h2>缺到秒的時刻？拍一張（iPhone）</h2>
+<div class="card"><p class="step">① 勤務卡下面，點有 📷 的車次</p>
+  <p style="margin:0">⏱ 到秒：<span class="yes">1550 ✓</span>　<span class="chip on">8816 📷</span></p></div>
+<div class="card"><p class="step">② 拍紙本時刻表，或選照片</p>
+  <div class="btn fake">📷 拍時刻表</div>
+  <p class="hint">時間跟 TOMIS 對過，再按「都對，存 8816」。</p></div>
+</body>
+</html>
